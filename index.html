@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KINETIC WEAVE // The Viral Jaw-Activated Expression Mask</title>
+    <meta name="description" content="The ultimate creator tech and streetwear cosplay mask. Engineered with kinetic jaw-activated blinking eyes. Drop closing before the July 30, 2026 cultural event.">
+    
+    <!-- Google Fonts for Clean, Futuristic Streetwear Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ==========================================================================
+           1. CSS RESET & NEO-STREETWEAR DESIGN VARIABLES
+           ========================================================================== */
+        :root {
+            --bg-main: #F8F9FA;
+            --bg-card: #FFFFFF;
+            --bg-dark: #09090B;
+            --accent-purple: #7C3AED;
+            --accent-purple-hover: #6D28D9;
+            --accent-lime: #CCFF00;
+            --text-main: #09090B;
+            --text-muted: #64748B;
+            --border-color: #E2E8F0;
+            --border-dark: #09090B;
+            --font-main: 'Space Grotesk', -apple-system, sans-serif;
+            --font-display: 'Syne', sans-serif;
+            --shadow-sharp: 5px 5px 0px #09090B;
+            --shadow-float: 0 20px 40px -15px rgba(124, 58, 237, 0.15);
+            --transition-fast: 0.2s ease;
+            --transition-smooth: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* ==========================================================================
+        4. DESKTOP RESTORATION BREAKPOINT
+        ========================================================================== */
+        @media (min-width: 640px) {
+            .image-overlay-tag {
+                bottom: 20px;
+                right: -10px; /* Restores the aesthetic offset on screens large enough to handle it */
+                font-size: 0.85rem;
+                padding: 0.6rem 1.2rem;
+            }
+
+            .countdown-section h2 {
+                font-size: 2.8rem;
+            }
+
+            .countdown-grid {
+                /* Restores the 4-column inline layout for tablets and desktops */
+                grid-template-columns: repeat(4, 1fr); 
+                max-width: 650px;
+                gap: 1rem;
+            }
+
+            .countdown-number {
+                font-size: 2.8rem;
+            }
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden !important; /* Forces mobile browser to clip overflows */
+        }
+
+        .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 1.25rem; /* Slightly tighter padding for mobile screens */
+        }
+
+        .text-center { text-align: center; }
+        .text-purple { color: var(--accent-purple); }
+        
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: var(--font-display);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+            line-height: 1.05;
+        }
+
+        h1 { font-size: 3.2rem; }
+        h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+        h3 { font-size: 1.5rem; }
+        
+        p {
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+
+        /* ==========================================================================
+           2. HYPEBEAST UI COMPONENTS & CRO BUTTONS
+           ========================================================================== */
+        /* Scrolling Marquee Announcement Bar */
+        .announcement-bar {
+            background-color: var(--bg-dark);
+            color: var(--accent-lime);
+            padding: 0.7rem 0;
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            overflow: hidden;
+            white-space: nowrap;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid var(--accent-lime);
+        }
+
+        .marquee-content {
+            display: inline-block;
+            animation: marquee 25s linear infinite;
+        }
+
+        @keyframes marquee {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(-50%, 0, 0); }
+        }
+
+        /* Brutalist / Streetwear CTA Button */
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--accent-purple);
+            color: #FFFFFF;
+            font-family: var(--font-main);
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 1.2rem 2.5rem;
+            border: 3px solid var(--border-dark);
+            border-radius: 12px;
+            text-decoration: none;
+            box-shadow: var(--shadow-sharp);
+            transition: var(--transition-fast);
+            cursor: pointer;
+            width: 100%;
+            max-width: 380px;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-purple-hover);
+            transform: translate(-2px, -2px);
+            box-shadow: 7px 7px 0px var(--border-dark);
+        }
+
+        .btn-primary:active {
+            transform: translate(2px, 2px);
+            box-shadow: 2px 2px 0px var(--border-dark);
+        }
+
+        /* Trust Badges */
+        .trust-icons {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        .trust-icons span {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: #FFFFFF;
+            padding: 0.4rem 0.8rem;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+        }
+
+        /* ==========================================================================
+           3. HERO SECTION (Clean, Tech-Forward, High-Contrast)
+           ========================================================================== */
+        .hero {
+            padding: 4rem 0 5rem;
+            position: relative;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .hero-text {
+            text-align: center;
+        }
+
+        .badge-tag {
+            display: inline-block;
+            background-color: var(--accent-lime);
+            color: var(--bg-dark);
+            border: 2px solid var(--border-dark);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+            box-shadow: 3px 3px 0px var(--border-dark);
+        }
+
+        .hero-text h1 {
+            margin-bottom: 1.2rem;
+        }
+
+        .hero-text .subtitle {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            max-width: 520px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image-card {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 440px;
+            background: #FFFFFF;
+            border: 3px solid var(--border-dark);
+            border-radius: 20px;
+            padding: 1rem;
+            box-shadow: 12px 12px 0px var(--accent-purple);
+            transform: rotate(-1deg);
+            transition: var(--transition-smooth);
+        }
+
+        .hero-image-card:hover {
+            transform: rotate(0deg) scale(1.01);
+        }
+
+        .hero-image-card img {
+            width: 100%;
+            border-radius: 12px;
+            display: block;
+            background: #F1F5F9;
+        }
+
+        .image-overlay-tag {
+        position: absolute;
+        bottom: 12px;
+        right: 12px; /* CHANGED: Removed negative positioning (-10px) for mobile */
+        background: var(--bg-dark);
+        color: #FFFFFF;
+        padding: 0.5rem 0.8rem;
+        border-radius: 6px;
+        font-weight: 700;
+        font-size: 0.75rem;
+        border: 2px solid var(--accent-lime);
+        box-shadow: 3px 3px 0px rgba(0,0,0,0.4);
+        z-index: 3;
+        max-width: calc(100% - 24px); /* Prevents badge from ever exceeding image width */
+        text-align: center;
+        }
+
+        /* ==========================================================================
+           4. COUNTDOWN SECTION (The Worldwide Event Drop)
+           ========================================================================== */
+        .countdown-section {
+        background-color: var(--bg-dark);
+        color: #FFFFFF;
+        padding: 3rem 0; /* Reduced vertical padding for mobile */
+        border-top: 3px solid var(--border-dark);
+        border-bottom: 3px solid var(--border-dark);
+        position: relative;
+        width: 100%;
+        }
+
+        /* Scale down the heading slightly on mobile so long words like "COUNTDOWN" fit */
+        .countdown-section h2 {
+            font-size: 2rem; 
+            letter-spacing: -1px;
+            word-wrap: break-word;
+        }
+
+        .countdown-section p {
+            color: #94A3B8;
+        }
+
+        .countdown-grid {
+        display: grid;
+        /* CHANGED: Defaults to a 2x2 grid on mobile screens for maximum legibility */
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 0.75rem;
+        max-width: 400px;
+        margin: 1.8rem auto 0;
+        }
+
+        .countdown-box {
+        background: rgba(255, 255, 255, 0.05);
+        border: 2px solid var(--accent-lime);
+        border-radius: 10px;
+        padding: 1rem 0.5rem;
+        text-align: center;
+        width: 100%; /* Ensures box stays inside grid track */
+        }
+
+        .countdown-number {
+        font-family: var(--font-display);
+        font-size: 2.2rem; /* CHANGED: Scaled down from 2.8rem for mobile screens */
+        font-weight: 800;
+        color: var(--accent-lime);
+        line-height: 1;
+        }
+
+        .countdown-label {
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: #FFFFFF;
+        margin-top: 0.3rem;
+        font-weight: 700;
+        }
+
+        /* ==========================================================================
+           5. FEATURES SECTION (Viral Tech & Mechanics)
+           ========================================================================== */
+        .section-pad {
+            padding: 5rem 0;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3.5rem;
+        }
+
+        .feature-card {
+            background: var(--bg-card);
+            border: 3px solid var(--border-dark);
+            border-radius: 16px;
+            padding: 2.5rem 2rem;
+            box-shadow: var(--shadow-sharp);
+            transition: var(--transition-fast);
+            position: relative;
+        }
+
+        .feature-card:hover {
+            transform: translate(-4px, -4px);
+            box-shadow: 9px 9px 0px var(--border-dark);
+            background-color: #FAF5FF;
+        }
+
+        .feature-icon-wrapper {
+            width: 60px;
+            height: 60px;
+            background-color: var(--accent-lime);
+            border: 2px solid var(--border-dark);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 3px 3px 0px var(--border-dark);
+        }
+
+        /* ==========================================================================
+           6. BENEFITS SECTION (Creator Culture & Anonymous Streaming)
+           ========================================================================== */
+        .benefits-wrapper {
+            background: #FFFFFF;
+            border: 3px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 3rem 1.5rem;
+            box-shadow: 12px 12px 0px var(--bg-dark);
+        }
+
+        .benefit-list {
+            list-style: none;
+            max-width: 750px;
+            margin: 2.5rem auto 0;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.2rem;
+            padding: 1.5rem;
+            border-bottom: 2px dashed var(--border-color);
+        }
+
+        .benefit-item:last-child {
+            border-bottom: none;
+        }
+
+        .bullet-tag {
+            background: var(--bg-dark);
+            color: var(--accent-lime);
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 0.9rem;
+            padding: 0.3rem 0.6rem;
+            border-radius: 6px;
+            flex-shrink: 0;
+            margin-top: 0.2rem;
+        }
+
+        /* ==========================================================================
+           7. INTERACTIVE GALLERY
+           ========================================================================== */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 3px solid var(--border-dark);
+            aspect-ratio: 4/3;
+            background: #E2E8F0;
+            box-shadow: var(--shadow-sharp);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            bottom: 12px;
+            left: 12px;
+            right: 12px;
+            background: #FFFFFF;
+            border: 2px solid var(--border-dark);
+            padding: 0.8rem 1rem;
+            font-weight: 700;
+            font-size: 0.9rem;
+            border-radius: 8px;
+            box-shadow: 3px 3px 0px var(--border-dark);
+        }
+
+        /* ==========================================================================
+           8. SOCIAL PROOF (Verified Streamer & Buyer Reviews)
+           ========================================================================== */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3.5rem;
+        }
+
+        .testimonial-card {
+            background: #FFFFFF;
+            border: 3px solid var(--border-dark);
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow-sharp);
+            position: relative;
+        }
+
+        .tag-verified {
+            display: inline-block;
+            background: #E0E7FF;
+            color: #3730A3;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            margin-bottom: 1rem;
+        }
+
+        .user-profile {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+            border-top: 2px solid var(--bg-main);
+            padding-top: 1.2rem;
+        }
+
+        .avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 10px;
+            background: var(--bg-dark);
+            color: var(--accent-lime);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.2rem;
+            border: 2px solid var(--border-dark);
+        }
+
+        /* ==========================================================================
+           9. SCARCITY BANNER (Hypebeast Drop Alert)
+           ========================================================================== */
+        .urgency-banner {
+            background-color: var(--accent-purple);
+            color: #FFFFFF;
+            border: 3px solid var(--border-dark);
+            border-radius: 20px;
+            padding: 3.5rem 2rem;
+            text-align: center;
+            box-shadow: 12px 12px 0px var(--border-dark);
+            position: relative;
+        }
+
+        .urgency-banner h2 {
+            color: #FFFFFF;
+        }
+
+        .urgency-banner p {
+            color: #E9D5FF;
+        }
+
+        .progress-bar-container {
+            width: 100%;
+            max-width: 450px;
+            height: 20px;
+            background: var(--bg-dark);
+            border-radius: 10px;
+            margin: 1.5rem auto;
+            border: 2px solid #FFFFFF;
+            overflow: hidden;
+            padding: 2px;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            width: 91%;
+            background-color: var(--accent-lime);
+            border-radius: 6px;
+        }
+
+        /* ==========================================================================
+           10. SPECIFICATIONS TABLE
+           ========================================================================== */
+        .specs-box {
+            background: #FFFFFF;
+            border: 3px solid var(--border-dark);
+            border-radius: 16px;
+            overflow: hidden;
+            max-width: 800px;
+            margin: 3rem auto 0;
+            box-shadow: var(--shadow-sharp);
+        }
+
+        .spec-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            padding: 1.2rem 1.5rem;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .spec-row:last-child {
+            border-bottom: none;
+        }
+
+        .spec-row:nth-child(even) {
+            background: var(--bg-main);
+        }
+
+        .spec-label {
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        /* ==========================================================================
+           11. FAQ ACCORDION
+           ========================================================================== */
+        .faq-container {
+            max-width: 800px;
+            margin: 3rem auto 0;
+        }
+
+        .faq-item {
+            background: #FFFFFF;
+            border: 3px solid var(--border-dark);
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            box-shadow: 4px 4px 0px var(--border-dark);
+            overflow: hidden;
+            transition: var(--transition-fast);
+        }
+
+        .faq-question {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 1.5rem;
+            text-align: left;
+            color: var(--text-main);
+            font-family: var(--font-main);
+            font-size: 1.1rem;
+            font-weight: 700;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .faq-icon {
+            font-size: 1.5rem;
+            font-weight: 800;
+            width: 32px;
+            height: 32px;
+            background: var(--bg-main);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--border-dark);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            padding: 0 1.5rem;
+            color: var(--text-muted);
+        }
+
+        .faq-item.active {
+            background: #FAF5FF;
+        }
+
+        .faq-item.active .faq-icon {
+            background: var(--accent-purple);
+            color: #FFFFFF;
+        }
+
+        .faq-item.active .faq-answer {
+            padding-bottom: 1.5rem;
+            max-height: 300px;
+        }
+
+        /* ==========================================================================
+           12. CHECKOUT SECTION
+           ========================================================================== */
+        .checkout-section {
+            background-color: var(--bg-dark);
+            color: #FFFFFF;
+            padding: 6rem 0;
+            text-align: center;
+            border-top: 3px solid var(--border-dark);
+            position: relative;
+        }
+
+        .checkout-section h2 { color: #FFFFFF; }
+        .checkout-section p { color: #94A3B8; }
+
+        .price-container {
+            margin: 2rem 0;
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+            gap: 1rem;
+        }
+
+        .price-old {
+            font-size: 1.5rem;
+            color: #64748B;
+            text-decoration: line-through;
+            font-weight: 600;
+        }
+
+        .price-new {
+            font-family: var(--font-display);
+            font-size: 4.5rem;
+            color: var(--accent-lime);
+            font-weight: 800;
+            line-height: 1;
+        }
+
+        .guarantee-box {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1rem 1.5rem;
+            border-radius: 12px;
+            margin-top: 2.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.85rem;
+            color: #E2E8F0;
+        }
+
+        /* ==========================================================================
+           13. FOOTER
+           ========================================================================== */
+        footer {
+            background: #000000;
+            color: #64748B;
+            padding: 3.5rem 0 2.5rem;
+            border-top: 1px solid #1E293B;
+            text-align: center;
+            font-size: 0.8rem;
+        }
+
+        .legal-disclaimer {
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            padding: 1.2rem;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            line-height: 1.6;
+            text-align: left;
+        }
+
+        /* ==========================================================================
+           14. RESPONSIVE BREAKPOINTS
+           ========================================================================== */
+        @media (min-width: 768px) {
+            h1 { font-size: 4.2rem; }
+            h2 { font-size: 3.2rem; }
+            
+            .hero-content {
+                grid-template-columns: 1.1fr 0.9fr;
+                text-align: left;
+            }
+
+            .hero-text {
+                text-align: left;
+            }
+
+            .hero-text .subtitle {
+                margin-left: 0;
+            }
+
+            .trust-icons {
+                justify-content: flex-start;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .testimonials-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .container {
+                padding: 0 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SCROLLING MARQUEE ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <div class="marquee-content">
+            ⚡ WORLDWIDE HYPE DROP // EXPRESS SHIPPING LIVE IN INDIA // PREPARE FOR THE JULY 30 CULTURAL EVENT // ZERO BATTERIES REQUIRED // KINETIC JAW TECH // ⚡ WORLDWIDE HYPE DROP // EXPRESS SHIPPING LIVE IN INDIA // PREPARE FOR THE JULY 30 CULTURAL EVENT // ZERO BATTERIES REQUIRED // KINETIC JAW TECH //
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="badge-tag">🔥 DROP 01 // KINETIC WEAVE</div>
+                <h1>THE VIRAL <span class="text-purple">EXPRESSION</span> MASK</h1>
+                <p class="subtitle">
+                    Engineered for content creators, streamers, and streetwear iconoclasts. Featuring revolutionary <strong>jaw-activated mechanical blinking eyes</strong>. Get ready to turn heads at the biggest cultural cinematic event on July 30.
+                </p>
+                <a href="#checkout" class="btn-primary">COP THE DROP NOW</a>
+                <div class="trust-icons">
+                    <span>⚡ No Batteries (100% Kinetic)</span>
+                    <span>📦 Free India Shipping</span>
+                    <span>🛡️ Verified Quality</span>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-image-card">
+                    <!-- Clean, studio/streetwear presentation referencing the user's blinking mask concept -->
+                    <img src="img\1.webp" alt="Kinetic Weave Expression Mask">
+                    <div class="image-overlay-tag">⚡ JAW-CONTROLLED APERTURE</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- COUNTDOWN TIMER SECTION -->
+    <section class="countdown-section text-center">
+        <div class="container">
+            <h2>THE JULY 30 COUNTDOWN</h2>
+            <p>The countdown to the most anticipated pop-culture release of 2026 is ticking. Gear up before opening day.</p>
+            <div class="countdown-grid" id="countdown">
+                <div class="countdown-box">
+                    <div class="countdown-number" id="days">00</div>
+                    <div class="countdown-label">Days</div>
+                </div>
+                <div class="countdown-box">
+                    <div class="countdown-number" id="hours">00</div>
+                    <div class="countdown-label">Hours</div>
+                </div>
+                <div class="countdown-box">
+                    <div class="countdown-number" id="minutes">00</div>
+                    <div class="countdown-label">Minutes</div>
+                </div>
+                <div class="countdown-box">
+                    <div class="countdown-number" id="seconds">00</div>
+                    <div class="countdown-label">Seconds</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+ 
+    
+    <!-- FEATURES SECTION -->
+    <section class="section-pad">
+        <div class="container">
+            <div class="text-center">
+                <h2>BUILT FOR <span class="text-purple">EXPRESSION</span></h2>
+                <p>No electronics to fail. Pure mechanical innovation designed for long-wear comfort and viral reactions.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">👁️</div>
+                    <h3>Kinetic Eye Shutter</h3>
+                    <p>Referencing our ergonomic chin-pad system: simply move your jaw naturally to trigger the internal mechanical linkage, causing the eye lenses to blink or narrow smoothly.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">🎧</div>
+                    <h3>Creator & Stream Ready</h3>
+                    <p>Whether you're filming TikToks, livestreaming on YouTube, or creating anonymous cosplay content, the high-contrast lenses deliver maximum visual impact on camera.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">🧵</div>
+                    <h3>Spandex Weave Fit</h3>
+                    <p>Constructed from ultra-breathable 4-way stretch fabric that hugs facial contours without overheating during convention walks or long theater screenings.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFITS SECTION -->
+    <section class="section-pad" style="background-color: #F1F5F9;">
+        <div class="container">
+            <div class="benefits-wrapper">
+                <div class="text-center">
+                    <h2>WHY THIS DROP IS <span class="text-purple">UNTOUCHABLE</span></h2>
+                    <p>Elevate your streetwear game and digital presence simultaneously.</p>
+                </div>
+                
+                <ul class="benefit-list">
+                    <li class="benefit-item">
+                        <div class="bullet-tag">01 // VIRAL HOOK</div>
+                        <div>
+                            <strong>Instant TikTok & Reels Engagement:</strong> The mechanical eye winks create immediate pattern-interrupts in social media feeds, sending engagement metrics soaring.
+                        </div>
+                    </li>
+                    <li class="benefit-item">
+                        <div class="bullet-tag">02 // IRL FLEX</div>
+                        <div>
+                            <strong>Own the Movie Premiere Runway:</strong> Don't just watch the July 30 release—be part of the spectacle. Stand out among thousands of fans as the main character.
+                        </div>
+                    </li>
+                    <li class="benefit-item">
+                        <div class="bullet-tag">03 // RELIABILITY</div>
+                        <div>
+                            <strong>Zero Charging or Battery Burnout:</strong> While electronic masks suffer from dead batteries and clunky wires, your kinetic jaw mechanism works 100% of the time, anywhere.
+                        </div>
+                    </li>
+                    <li class="benefit-item">
+                        <div class="bullet-tag">04 // COMFORT</div>
+                        <div>
+                            <strong>Full HD Mesh Visibility:</strong> The specialized micro-perforated see-through lens gives you complete outward visibility while rendering your eyes invisible to the public.
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE GALLERY SECTION -->
+    <section class="section-pad">
+        <div class="container text-center">
+            <h2>THE <span class="text-purple">AESTHETIC</span></h2>
+            <p>From studio lighting to streetwear meetups, see how Kinetic Weave performs.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1635863138275-d9b33299680b?auto=format&fit=crop&w=600&q=80" alt="Close up of mesh lens">
+                    <div class="gallery-caption">Precision Shutter Assembly</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=600&q=80" alt="Streetwear cosplay meetup">
+                    <div class="gallery-caption">Con & Premiere Ready</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1608889175123-8ee362201f81?auto=format&fit=crop&w=600&q=80" alt="Packaging box">
+                    <div class="gallery-caption">Custom Collector Box Included</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF & TESTIMONIALS -->
+    <section class="section-pad" style="background-color: #FFFFFF; border-top: 2px solid var(--border-color); border-bottom: 2px solid var(--border-color);">
+        <div class="container text-center">
+            <h2>COMMUNITY <span class="text-purple">REACTIONS</span></h2>
+            <p>Over 2,500+ creators and fans across India have secured their drop.</p>
+            
+            <div class="testimonials-grid text-left">
+                <div class="testimonial-card">
+                    <span class="tag-verified">✓ VERIFIED CREATOR</span>
+                    <p>"The jaw control is stupidly responsive. I wore this in my last YouTube stream and the chat went completely insane every time the mask winked. Best purchase of the year by far."</p>
+                    <div class="user-profile">
+                        <div class="avatar">K</div>
+                        <div>
+                            <strong style="display: block;">Kabir D.</strong>
+                            <span style="font-size: 0.85rem; color: var(--text-muted);">Tech & Gaming Streamer • Bengaluru</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <span class="tag-verified">✓ VERIFIED BUYER</span>
+                    <p>"I bought this specifically to wear to the July 30 movie release with my friends. The breathability is 10/10 and it doesn't get hot or stuffy. Highly recommend buying before it sells out!"</p>
+                    <div class="user-profile">
+                        <div class="avatar">S</div>
+                        <div>
+                            <strong style="display: block;">Siddharth M.</strong>
+                            <span style="font-size: 0.85rem; color: var(--text-muted);">Streetwear Collector • Mumbai</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <span class="tag-verified">✓ VERIFIED BUYER</span>
+                    <p>"The fact that it doesn't use batteries is genius. You just move your chin slightly and the mechanical eyes close. Fits my head perfectly thanks to the adjustable strap inside."</p>
+                    <div class="user-profile">
+                        <div class="avatar">T</div>
+                        <div>
+                            <strong style="display: block;">Tanisha R.</strong>
+                            <span style="font-size: 0.85rem; color: var(--text-muted);">Cosplay Artist • New Delhi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCARCITY BANNER -->
+    <section class="section-pad">
+        <div class="container">
+            <div class="urgency-banner">
+                <h2>🚨 BATCH #01 IS <span style="color: var(--accent-lime);">91% SOLD OUT</span> 🚨</h2>
+                <p style="max-width: 600px; margin: 0.8rem auto;">Due to viral demand on TikTok and Instagram ahead of the upcoming movie drop, our initial production run is almost exhausted. Order now to guarantee delivery.</p>
+                
+                <div class="progress-bar-container">
+                    <div class="progress-bar-fill"></div>
+                </div>
+                <p style="font-size: 0.9rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; margin-top: 1rem; color: #FFFFFF;">Only 34 Units Remaining in Current Stock</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPECIFICATIONS -->
+    <section class="section-pad">
+        <div class="container text-center">
+            <h2>TECH <span class="text-purple">SPECS</span></h2>
+            <p>Zero fluff. Exactly what's inside the box.</p>
+            
+            <div class="specs-box text-left">
+                <div class="spec-row">
+                    <span class="spec-label">Chassis & Fabric</span>
+                    <span>92% High-Density Polyester, 8% Elastane (4-Way Breathable Spandex)</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Lens Construction</span>
+                    <span>High-Impact Polymer Eye Frames with Micro-Perforated Vision Mesh</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Aperture Engine</span>
+                    <span>Internal Kinetic Chin-Lever (Mechanically triggered, zero electricity required)</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Fit & Calibration</span>
+                    <span>Universal Adult/Teen Fit (Includes internal chin pad calibration slots)</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Box Contents</span>
+                    <span>1x Kinetic Weave Mask, 1x Display Collector Box, 1x Quick-Start Guide</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Maintenance</span>
+                    <span>Hand wash interior gently with damp cloth. Keep mechanical hinge dry.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section class="section-pad" style="background-color: #F8F9FA;">
+        <div class="container text-center">
+            <h2>GOT <span class="text-purple">QUESTIONS?</span></h2>
+            <p>We've got answers. Everything you need to know before copping.</p>
+            
+            <div class="faq-container text-left">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How does the jaw-controlled blinking actually work?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>The mask uses a brilliant kinetic linkage system. Inside the chin area rests an ergonomic pad. As you naturally open your mouth or move your jaw downward, it pulls the mechanical levers connected to the eye shutters, creating a seamless blinking or squinting effect. It requires zero batteries or remotes!</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Will I get my order before the July 30 movie release?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We ship all orders across India via priority express couriers (Delhivery, BlueDart, DTDC). Orders to major metro cities typically arrive within 3-4 business days, while regional areas take 5-7 days. Ordering today guarantees your gear arrives well ahead of the July 30 premiere.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can I see clearly through the mesh lenses?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. The eye lenses are crafted with a specialized micro-perforated see-through mesh. When wearing the mask, your outward visibility is crystal clear even in moderately lit rooms, while from the outside, your eyes remain completely hidden from viewers.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is the mask comfortable for long periods of wear?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes. The exterior fabric is lightweight, highly breathable 4-way spandex engineered specifically to prevent heat trapping. The internal chin lever is padded for comfort and can be adjusted to match your exact facial geometry for stress-free wear.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is your return and exchange policy?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We back every drop with a 7-day replacement guarantee against transit damage or manufacturing defects. If your mask arrives damaged or the mechanical linkage needs adjustment, simply message our support desk for an immediate replacement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHECKOUT CTA SECTION -->
+    <section class="checkout-section" id="checkout">
+        <div class="container">
+            <div class="badge-tag" style="background: var(--accent-purple); color: #FFFFFF; border-color: #FFFFFF;">⚡ EXCLUSIVE DROP PRICING</div>
+            <h2>SECURE YOUR <span style="color: var(--accent-lime);">KINETIC WEAVE</span></h2>
+            <p style="max-width: 550px; margin: 0.5rem auto;">Don't show up to the premiere empty-handed. Lock in your order from Batch #01 before the drop closes permanently.</p>
+            
+            <div class="price-container">
+                <span class="price-old">₹4,999</span>
+                <span class="price-new">₹2,999</span>
+            </div>
+            <p style="font-size: 0.95rem; color: #E9D5FF; font-weight: 700; margin-bottom: 2.5rem;">Save ₹2,000 (40% OFF) + Free Express Shipping across India</p>
+            
+            <a href="#checkout-link" class="btn-primary" style="max-width: 440px; font-size: 1.25rem; padding: 1.4rem 3rem; background-color: var(--accent-lime); color: var(--bg-dark);">
+                COP NOW — ₹2,999
+            </a>
+            
+            <div>
+                <div class="guarantee-box">
+                    <span>🛡️ 7-Day Replacement Warranty</span>
+                    <span>•</span>
+                    <span>🔒 256-Bit SSL Secured Checkout</span>
+                    <span>•</span>
+                    <span>📦 Tracked Courier Delivery</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER & LEGAL COMPLIANCE -->
+    <footer>
+        <div class="container">
+            <div class="legal-disclaimer">
+                <strong style="color: #94A3B8;">IMPORTANT BRAND & LEGAL DISCLAIMER:</strong><br>
+                This website and the products sold herein are independent, fan-inspired wearable accessories created for cosplay, content creation, and streetwear celebration. Kinetic Weave Studio is an independent brand and is NOT officially licensed by, endorsed by, affiliated with, or associated with Marvel Studios, Sony Pictures Entertainment, Walt Disney Studios, or the Spider-Man franchise. References to upcoming cinematic releases, including "Spider-Man: Brand New Day," are made purely as factual, informational references to cultural events of interest to our creator community. No copyrighted movie posters, proprietary emblems, or official logos are used on this product or landing page.
+            </div>
+            <p>&copy; 2026 Kinetic Weave Studio. All Rights Reserved. Engineered for creators across India.</p>
+        </div>
+    </footer>
+
+    <!-- ==========================================================================
+       15. JAVASCRIPT (Countdown Timer & Interactive Accordion)
+       ========================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            /* --- 1. LIVE COUNTDOWN TIMER TO JULY 30, 2026 --- */
+            // Target date set to July 30, 2026, 00:00:00 IST (UTC+5:30)
+            const targetDate = new Date('2026-07-30T00:00:00+05:30').getTime();
+
+            function updateCountdown() {
+                const now = new Date().getTime();
+                const difference = targetDate - now;
+
+                if (difference > 0) {
+                    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+                    const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                    const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+                    const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+                    document.getElementById('days').innerText = String(days).padStart(2, '0');
+                    document.getElementById('hours').innerText = String(hours).padStart(2, '0');
+                    document.getElementById('minutes').innerText = String(minutes).padStart(2, '0');
+                    document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
+                } else {
+                    document.getElementById('countdown').innerHTML = '<div style="grid-column: span 4; font-size: 1.5rem; font-weight: bold; color: var(--accent-lime);">THE DROP IS LIVE!</div>';
+                }
+            }
+
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            /* --- 2. FAQ ACCORDION INTERACTIVITY --- */
+            const faqItems = document.querySelectorAll('.faq-item');
+
+            faqItems.forEach(item => {
+                const button = item.querySelector('.faq-question');
+                
+                button.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    
+                    faqItems.forEach(otherItem => {
+                        otherItem.classList.remove('active');
+                        otherItem.querySelector('.faq-icon').innerText = '+';
+                    });
+
+                    if (!isActive) {
+                        item.classList.add('active');
+                        item.querySelector('.faq-icon').innerText = '×';
+                    }
+                });
+            });
+
+            /* --- 3. SMOOTH SCROLLING --- */
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId !== '#' && targetId.startsWith('#')) {
+                        e.preventDefault();
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            targetElement.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'start'
+                            });
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
